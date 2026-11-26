@@ -1,0 +1,4 @@
+.DS_Store
+concepts/
+.impeccable/review/
+.impeccable/*.local.json
